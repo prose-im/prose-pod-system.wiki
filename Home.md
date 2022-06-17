@@ -8,3 +8,7 @@ They are used to package everything together, namely:
 * The **Prose Pod Dashboard** (the Web interface that let users access the REST API features, eg. to create new XMPP accounts — [repository here](https://github.com/prose-im/prose-pod-dashboard));
 
 All those components are running in a Docker container. The data storage for the XMPP server and API are backed by a mounted folder.
+
+## Tasks Priorization
+
+In order for us to reach MVP swiftly, a dedicated [Priorization](/Priorization) page is available.
