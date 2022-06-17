@@ -5,6 +5,14 @@ This page details all tasks that should be priorized in order to reach a state o
 The steps that should be taken are described in order below:
 
 1. [ ] **Docker packaging** (minimal Alpine + Prosody XMPP server + Web server acting as a proxy);
+  * ETA: ~1 day
+  * User: @valeriansaliou
 2. [ ] Design the **Web administration UI** (Sketch design)
+  * ETA: ~4 days
+  * User: @valeriansaliou
 3. [ ] Implement the **Pod administration API** server (Rust, REST API)
+  * ETA: ~5 days
+  * User: @valeriansaliou
 4. [ ] Implement the **Pod dashboard UI** (VueJS, static build, from the Sketch designs)
+  * ETA: ~12 days
+  * User: @valeriansaliou
