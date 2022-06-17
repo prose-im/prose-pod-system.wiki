@@ -22,6 +22,8 @@ The steps that should be taken are described in order below:
 * [ ] Implement the **Pod administration API** server (Rust, REST API)
   * ETA: ~5 days
   * User: [@valeriansaliou](https://github.com/valeriansaliou)
+  * ⚠️ Concerns:
+    1. REST API routes need to be properly namespaced in their naming so that the same API can also be used for TBD plugin integrations.
 
 ### 4. Pod dashboard UI
 
