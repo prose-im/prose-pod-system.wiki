@@ -11,4 +11,4 @@ All those components are running in a Docker container. The data storage for the
 
 ## Tasks Priorization
 
-In order for us to reach MVP swiftly, a dedicated [Priorization](/Priorization) page is available.
+In order for us to reach MVP swiftly, a dedicated [Priorization](./Priorization) page is available.
