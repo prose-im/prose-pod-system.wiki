@@ -1,6 +1,6 @@
 The Prose Pod system project is where Prose Pod server configurations and build rules live.
 
-**They are used to package everything together, namely:**
+They are used to package everything together, namely:
 
 * The **Prosody XMPP** server (its configuration files are defined in this project);
 * The **Prose modules for Prosody** (its configuration files are defined in this project);
