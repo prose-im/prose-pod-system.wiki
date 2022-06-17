@@ -6,25 +6,25 @@ The steps that should be taken are described in order below:
 
 ### 1. Docker packaging
 
-[ ] **Docker packaging** (minimal Alpine + Prosody XMPP server + Web server acting as a proxy);
+* [ ] **Docker packaging** (minimal Alpine + Prosody XMPP server + Web server acting as a proxy);
 
   * ETA: ~1 day
   * User: [@valeriansaliou](https://github.com/valeriansaliou)
 
 ### 2. Web administration UI design
 
-[ ] Design the **Web administration UI** (Sketch design)
+* [ ] Design the **Web administration UI** (Sketch design)
   * ETA: ~4 days
   * User: [@valeriansaliou](https://github.com/valeriansaliou)
 
 ### 3. Pod administration API server
 
-[ ] Implement the **Pod administration API** server (Rust, REST API)
+* [ ] Implement the **Pod administration API** server (Rust, REST API)
   * ETA: ~5 days
   * User: [@valeriansaliou](https://github.com/valeriansaliou)
 
 ### 4. Pod dashboard UI
 
-[ ] Implement the **Pod dashboard UI** (VueJS, static build, from the Sketch designs)
+* [ ] Implement the **Pod dashboard UI** (VueJS, static build, from the Sketch designs)
   * ETA: ~12 days
   * User: [@valeriansaliou](https://github.com/valeriansaliou)
