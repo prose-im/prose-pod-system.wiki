@@ -1,6 +1,8 @@
 The Prose Pod system project is where Prose Pod server configurations and build rules live.
 
-They are used to package everything together, namely:
+## Purpose
+
+This project is used to package everything together, namely:
 
 * The **Prosody XMPP** server (its configuration files are defined in this project);
 * The **Prose modules for Prosody** (its configuration files are defined in this project);
@@ -9,6 +11,8 @@ They are used to package everything together, namely:
 
 All those components are running in a Docker container. The data storage for the XMPP server and API are backed by a mounted folder.
 
-## Tasks Priorization
+## Project Management
+
+### Tasks Priorization
 
 In order for us to reach MVP swiftly, a dedicated [Priorization](./Priorization) page is available.
