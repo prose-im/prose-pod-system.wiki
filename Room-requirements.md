@@ -85,6 +85,10 @@ The server also automatically [registers users with a room](https://xmpp.org/ext
 
 TBD: It seems that MUC affiliations may only complicate our implementation and that we should instead consider global [[roles|Roles]] and room-specific settings when evaluating the permissions of a user.
 
+### Renaming a room
+
+Same as inviting users to a room. Standard behavior is that a MUC owner can rename a room but it seems that a better fit would be to consider global roles.
+
 
 ### Converting between room types
 
