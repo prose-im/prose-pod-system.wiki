@@ -89,6 +89,10 @@ TBD: It seems that MUC affiliations may only complicate our implementation and t
 
 Same as inviting users to a room. Standard behavior is that a MUC owner can rename a room but it seems that a better fit would be to consider global roles.
 
+### Destroying a room
+
+Same problem as above. Standard behavior is that a MUC owner can destroy a room but it seems that a better fit would be to consider global roles.
+
 
 ### Converting between room types
 
