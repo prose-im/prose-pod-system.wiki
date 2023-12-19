@@ -60,7 +60,7 @@ Prose's `muc_mod` follows the [standard procedure of creating a room](https://xm
 
 Instead of offering to configure each room attribute separately Prose's configuration form offers a custom field `{http://prose.org/protocol/muc}roomconfig_roomtype` with the options `group`, `private-channel` and `public-channel`. Once submitted the server creates a room with the attributes outlined below.
 
-If `roomconfig_roomtype` is `group`, the field `muc#roomconfig_roomowners` is mandatory and must contain at least two entries. The specified users and the creator of the room will then be enlisted as owners of the room. The creator may or may not be specified explicitly. The server also ensures that the room's JID has the shape `org.prose.group.{$HASH}` where `$HASH` is the SHA-1 checksum of all JIDs of the group's members (including the group's creator) sorted alphabetically. This is to ensure that a groups are unique and can be easily discovered.
+If `roomconfig_roomtype` is `group`, the field `muc#roomconfig_roomowners` is mandatory and must contain at least two entries. The specified users and the creator of the room will then be enlisted as owners of the room and will receive [mediated invites](https://xmpp.org/extensions/xep-0045.html#invite-mediated). The creator may or may not be specified explicitly. The server also ensures that the room's JID has the shape `org.prose.group.{$HASH}` where `$HASH` is the SHA-1 checksum of all JIDs of the group's members (including the group's creator) sorted alphabetically. This is to ensure that a groups are unique and can be easily discovered.
 
 If `roomconfig_roomtype` is not `group` the value of `muc#roomconfig_roomowners` is silently ignored.
 
